@@ -1,0 +1,21 @@
+{
+  "name": "india-post-accessibility-audit",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm --workspace @rabtech-audit/server run dev",
+    "dev:client": "npm --workspace @rabtech-audit/client run dev",
+    "test:architecture": "node tests/architecture.test.js",
+    "lighthouse": "node scripts/run-pagespeed.js",
+    "test:semantic": "node tests/semantic-accessibility.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

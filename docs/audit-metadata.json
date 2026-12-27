@@ -1,0 +1,13 @@
+{
+  "target": "India Post",
+  "url": "https://www.indiapost.gov.in/",
+  "audit_date": "2026-09-14",
+  "method": [
+    "public indexed page review",
+    "keyboard/accessibility risk review",
+    "WCAG mapping",
+    "architecture review"
+  ],
+  "lighthouse_numeric_score": 93,
+  "lighthouse_note": "Captured from Chrome DevTools Lighthouse on 2026-09-14; screenshot stored in docs/lighthouse/."
+}
